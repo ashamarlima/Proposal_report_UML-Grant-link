@@ -1,196 +1,191 @@
-<?xml version="1.0" encoding="utf-8"?>
-<mxfile host="app.diagrams.net" modified="2026-11-29T15:15:00.000Z" agent="SmartEdu COMP1682 Generator" version="24.7.17" type="device">
-  <diagram id="smartedu-methodology-fig3" name="Figure 3 - Hybrid DSR &amp; Iterative Agile-DSDM Process Model">
-    <mxGraphModel dx="1720" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="1060" math="0" shadow="0" background="#FFFFFF">
-      <root>
-        <mxCell id="0"/>
-        <mxCell id="1" parent="0"/>
-        <mxCell id="title" value="&lt;b&gt;Figure 3: Hybrid Design Science Research (DSR) &amp;amp; Iterative Agile/DSDM Process Model — SmartEdu&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#002147;strokeColor=#002147;fontColor=#FFFFFF;fontSize=15;fontFamily=Helvetica;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="20" y="15" width="1640" height="48" as="geometry"/>
-        </mxCell>
-        <mxCell id="dsr_band" value="&lt;b&gt;MACRO ACADEMIC RESEARCH FRAMEWORK — Design Science Research (DSR) Six-Activity Cycle (Hevner et al., 2004; Peffers et al., 2007)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F6FC;strokeColor=#002147;strokeWidth=2;dashed=1;dashPattern=8 4;verticalAlign=top;align=left;fontSize=11.5;fontColor=#002147;fontFamily=Helvetica;spacingTop=8;spacingLeft=14;arcSize=3;" vertex="1" parent="1">
-          <mxGeometry x="20" y="80" width="1640" height="195" as="geometry"/>
-        </mxCell>
-        <mxCell id="dsr_1" value="&lt;b&gt;1. Problem Identification&lt;/b&gt;&lt;br/&gt;&lt;font color='#475569'&gt;&lt;i&gt;(Section 1 &amp;amp; Feasibility)&lt;/i&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• Fragmented school tools&lt;br/&gt;• Split-attention PDFs &amp;amp; drift&lt;br/&gt;• Minor-learner AI/PII risks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontColor=#0F172A;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="40" y="120" width="232" height="118" as="geometry"/>
-        </mxCell>
-        <mxCell id="dsr_2" value="&lt;b&gt;2. Define Objectives&lt;/b&gt;&lt;br/&gt;&lt;font color='#475569'&gt;&lt;i&gt;(Sections 2–3 &amp;amp; Analysis)&lt;/i&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• Aim &amp;amp; 5 Objectives (O1–O5)&lt;br/&gt;• 6 Design Principles (P1–P6)&lt;br/&gt;• MoSCoW FR1–FR20 &amp;amp; NFR1–10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontColor=#0F172A;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="306" y="120" width="238" height="118" as="geometry"/>
-        </mxCell>
-        <mxCell id="dsr_3" value="&lt;b&gt;3. Design &amp;amp; Development&lt;/b&gt;&lt;br/&gt;&lt;font color='#BFDBFE'&gt;&lt;i&gt;(Expanded via Agile/DSDM Below)&lt;/i&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• 11 vertical feature slices&lt;br/&gt;• 14 MongoDB collections + GridFS&lt;br/&gt;• 6 timeboxed iterative sprints" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E3A5F;strokeColor=#002147;strokeWidth=2.2;verticalAlign=top;align=left;fontSize=9.8;fontColor=#FFFFFF;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="578" y="120" width="260" height="118" as="geometry"/>
-        </mxCell>
-        <mxCell id="dsr_4" value="&lt;b&gt;4. Demonstration&lt;/b&gt;&lt;br/&gt;&lt;font color='#475569'&gt;&lt;i&gt;(Role-Based Prototypes)&lt;/i&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• Admin, Teacher &amp;amp; Student flows&lt;br/&gt;• 4 Supervisor Review checkpoints&lt;br/&gt;• Initial &amp;amp; final live demos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontColor=#0F172A;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="872" y="120" width="236" height="118" as="geometry"/>
-        </mxCell>
-        <mxCell id="dsr_5" value="&lt;b&gt;5. Evaluation&lt;/b&gt;&lt;br/&gt;&lt;font color='#475569'&gt;&lt;i&gt;(Technical &amp;amp; Governance QA)&lt;/i&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• Vitest &amp;amp; node:test suites&lt;br/&gt;• checkModulePaths.js gate&lt;br/&gt;• ISO/IEC 25010 &amp;amp; LSEPI audit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontColor=#0F172A;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="1142" y="120" width="236" height="118" as="geometry"/>
-        </mxCell>
-        <mxCell id="dsr_6" value="&lt;b&gt;6. Communication&lt;/b&gt;&lt;br/&gt;&lt;font color='#475569'&gt;&lt;i&gt;(COMP1682 Dissemination)&lt;/i&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• Project Proposal &amp;amp; Pitch&lt;br/&gt;• Final Report (10k–12k words)&lt;br/&gt;• Code archive &amp;amp; Viva defence" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontColor=#0F172A;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="1412" y="120" width="228" height="118" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_d12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#002147;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="dsr_1" target="dsr_2">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_d23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#002147;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="dsr_2" target="dsr_3">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_d34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#002147;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="dsr_3" target="dsr_4">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_d45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#002147;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="dsr_4" target="dsr_5">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_d56" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#002147;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="dsr_5" target="dsr_6">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_eval_back" value="Iterative DSR Refinement (Feedback from Reviews, Tests &amp;amp; ISO 25010 Audit)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.6;dashed=1;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=9.5;fontStyle=1;fontColor=#1D4ED8;labelBackgroundColor=#F0F6FC;" edge="1" parent="1" source="dsr_5" target="dsr_2">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1260" y="260"/>
-              <mxPoint x="425" y="260"/>
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="agile_band" value="&lt;b&gt;SOFTWARE ENGINEERING EXECUTION ENGINE — Iterative Agile Scrum &amp;amp; DSDM Timeboxed Delivery (Sprints 1–6  |  16 Weeks / 80 Working Days)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#1D4ED8;strokeWidth=2.2;dashed=1;dashPattern=8 4;verticalAlign=top;align=left;fontSize=11.5;fontColor=#1E3A8A;fontFamily=Helvetica;spacingTop=8;spacingLeft=14;arcSize=3;" vertex="1" parent="1">
-          <mxGeometry x="20" y="305" width="1640" height="520" as="geometry"/>
-        </mxCell>
-        <mxCell id="gov_col" value="&lt;b&gt;DSDM &amp;amp; Agile Governance Controls&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=10.5;fontColor=#0369A1;fontFamily=Helvetica;spacingTop=6;spacingLeft=10;arcSize=4;" vertex="1" parent="1">
-          <mxGeometry x="40" y="342" width="330" height="464" as="geometry"/>
-        </mxCell>
-        <mxCell id="gov_moscow" value="&lt;b&gt;1. MoSCoW Backlog Prioritisation&lt;/b&gt;&lt;br/&gt;• &lt;b&gt;Must Have:&lt;/b&gt; Auth, RBAC, Subjects, PDFs, Quizzes&lt;br/&gt;• &lt;b&gt;Should Have:&lt;/b&gt; Hotspots, Courses, Events, Chat, XP&lt;br/&gt;• &lt;b&gt;Could Have:&lt;/b&gt; Video Insights, Activity Feed&lt;br/&gt;• &lt;b&gt;Won't Have:&lt;/b&gt; Timetables, Billing, Payroll" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontColor=#0C4A6E;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="55" y="376" width="300" height="108" as="geometry"/>
-        </mxCell>
-        <mxCell id="gov_timebox" value="&lt;b&gt;2. Fixed Timeboxing (6 Sprints)&lt;/b&gt;&lt;br/&gt;• 2–3 week fixed iterations across 16 weeks&lt;br/&gt;• Includes +1 wk Sprint 4 buffer for pdf.js&lt;br/&gt;• Scope flexes via MoSCoW; deadlines stay fixed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontColor=#0C4A6E;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="55" y="496" width="300" height="88" as="geometry"/>
-        </mxCell>
-        <mxCell id="gov_dsdm" value="&lt;b&gt;3. DSDM 5-Phase Alignment&lt;/b&gt;&lt;br/&gt;• Feasibility (S1) → Business Study (S1–2)&lt;br/&gt;• Functional Model Iteration (S2–4)&lt;br/&gt;• Design &amp;amp; Build (S4–6) → Implementation (S6)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontColor=#0C4A6E;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="55" y="596" width="300" height="88" as="geometry"/>
-        </mxCell>
-        <mxCell id="gov_review" value="&lt;b&gt;4. Facilitated Supervisor Reviews&lt;/b&gt;&lt;br/&gt;• 4 structured checkpoints with &lt;b&gt;PhucLTH&lt;/b&gt;:&lt;br/&gt;  R1 Scope • R2 Storage • R3 AI • R4 Pre-Sub QA&lt;br/&gt;• Continuous Risk Register monitoring (R1–R6)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontColor=#0C4A6E;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="55" y="696" width="300" height="94" as="geometry"/>
-        </mxCell>
-        <mxCell id="sprint_col" value="&lt;b&gt;Six Timeboxed Vertical-Slice Sprints (Iterative Increment Construction — client/ + server/)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1D4ED8;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=10.5;fontColor=#1E3A8A;fontFamily=Helvetica;spacingTop=6;spacingLeft=10;arcSize=4;" vertex="1" parent="1">
-          <mxGeometry x="395" y="342" width="850" height="464" as="geometry"/>
-        </mxCell>
-        <mxCell id="sp_1" value="&lt;b&gt;Sprint 1 (W1–W2)&lt;/b&gt;  &lt;font color='#1D4ED8'&gt;[Feasibility]&lt;/font&gt;&lt;br/&gt;&lt;b&gt;Inception &amp;amp; Core Auth&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• Lit review, P1–P6 &amp;amp; Proposal&lt;br/&gt;• Express 5 + React 19 scaffold&lt;br/&gt;• HTTP-only JWT &amp;amp; RBAC guards&lt;br/&gt;• Random-password seed.js" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontColor=#0F172A;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="412" y="378" width="256" height="150" as="geometry"/>
-        </mxCell>
-        <mxCell id="sp_2" value="&lt;b&gt;Sprint 2 (W3–W5)&lt;/b&gt;  &lt;font color='#1D4ED8'&gt;[Business]&lt;/font&gt;&lt;br/&gt;&lt;b&gt;Users, Classes &amp;amp; Courses&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• Admin User &amp;amp; Class CRUD&lt;br/&gt;• Unified Subject catalogue (P1)&lt;br/&gt;• Teacher elective approval roster&lt;br/&gt;• &lt;i&gt;Milestone: Supervisor Review 1&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontColor=#0F172A;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="692" y="378" width="256" height="150" as="geometry"/>
-        </mxCell>
-        <mxCell id="sp_3" value="&lt;b&gt;Sprint 3 (W6–W8)&lt;/b&gt;  &lt;font color='#1D4ED8'&gt;[Prototype]&lt;/font&gt;&lt;br/&gt;&lt;b&gt;Storage &amp;amp; PDF Ingestion&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• GridFS &amp;amp; LocalFS drivers&lt;br/&gt;• Magic-byte &amp;amp; photo-to-PDF&lt;br/&gt;• HMAC signed URLs &amp;amp; reorder&lt;br/&gt;• &lt;i&gt;Milestone: Review 2 / Init. Rpt&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontColor=#0F172A;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="972" y="378" width="256" height="150" as="geometry"/>
-        </mxCell>
-        <mxCell id="sp_4" value="&lt;b&gt;Sprint 4 (W9–W11 +1w)&lt;/b&gt; &lt;font color='#4338CA'&gt;[Build]&lt;/font&gt;&lt;br/&gt;&lt;b&gt;AI Hotspots, Notes &amp;amp; Quiz&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• Central Gemini gateway (P2)&lt;br/&gt;• pdfjs-dist 2D affine hotspots&lt;br/&gt;• Draggable popover &amp;amp; A–H picker&lt;br/&gt;• Notes, Flashcards, Server Quiz" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4F46E5;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.4;fontColor=#1E1B4B;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="412" y="560" width="256" height="150" as="geometry"/>
-        </mxCell>
-        <mxCell id="sp_5" value="&lt;b&gt;Sprint 5 (W12–W13)&lt;/b&gt;  &lt;font color='#1D4ED8'&gt;[Build]&lt;/font&gt;&lt;br/&gt;&lt;b&gt;Events, Chat &amp;amp; AI Alerts&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• Auto-expiring Events spotlight&lt;br/&gt;• Polled Class &amp;amp; Course chats&lt;br/&gt;• Floating AI NotificationDrawer&lt;br/&gt;• &lt;i&gt;Milestone: Supervisor Review 3&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontColor=#0F172A;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="692" y="560" width="256" height="150" as="geometry"/>
-        </mxCell>
-        <mxCell id="sp_6" value="&lt;b&gt;Sprint 6 (W14–W16)&lt;/b&gt;  &lt;font color='#1D4ED8'&gt;[Deploy]&lt;/font&gt;&lt;br/&gt;&lt;b&gt;Gamification, QA &amp;amp; Report&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• Marked GradePaperViewer&lt;br/&gt;• Idempotent XP, Leaderboard, 15 Badges&lt;br/&gt;• Full QA, ISO 25010 &amp;amp; LSEPI&lt;br/&gt;• &lt;i&gt;Milestone: Review 4 &amp;amp; Viva&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontColor=#0F172A;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="972" y="560" width="256" height="150" as="geometry"/>
-        </mxCell>
-        <mxCell id="sp_cycle" value="&lt;b&gt;Per-Sprint Micro-Cycle:&lt;/b&gt;   Select MoSCoW Stories  →  Build Mirrored Vertical Slice (client/ + server/)  →  Run Automated QA Gates  →  Commit &amp;amp; Review Increment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1E40AF;strokeWidth=1.3;fontSize=9.8;fontColor=#1E3A8A;fontFamily=Helvetica;arcSize=10;spacing=6;" vertex="1" parent="1">
-          <mxGeometry x="412" y="732" width="816" height="56" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_s12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.8;endArrow=classic;" edge="1" parent="1" source="sp_1" target="sp_2">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_s23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.8;endArrow=classic;" edge="1" parent="1" source="sp_2" target="sp_3">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_s34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.8;endArrow=classic;" edge="1" parent="1" source="sp_3" target="sp_4">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1100" y="544"/>
-              <mxPoint x="540" y="544"/>
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e_s45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.8;endArrow=classic;" edge="1" parent="1" source="sp_4" target="sp_5">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_s56" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.8;endArrow=classic;" edge="1" parent="1" source="sp_5" target="sp_6">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="qa_col" value="&lt;b&gt;Automated QA &amp;amp; Structural Integrity Gates&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#059669;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=10.5;fontColor=#065F46;fontFamily=Helvetica;spacingTop=6;spacingLeft=10;arcSize=4;" vertex="1" parent="1">
-          <mxGeometry x="1270" y="342" width="370" height="464" as="geometry"/>
-        </mxCell>
-        <mxCell id="qa_static" value="&lt;b&gt;Gate 1: Static Code &amp;amp; Import Gate&lt;/b&gt;&lt;br/&gt;• ESLint (React hooks &amp;amp; dependency hygiene)&lt;br/&gt;• &lt;b&gt;checkModulePaths.js&lt;/b&gt; (npm pretest hook)&lt;br/&gt;  Halts test run if stale relative imports exist" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontColor=#064E3B;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="1286" y="376" width="338" height="86" as="geometry"/>
-        </mxCell>
-        <mxCell id="qa_client" value="&lt;b&gt;Gate 2: Client Automated Suite (Vitest 5)&lt;/b&gt;&lt;br/&gt;• React Testing Library + JSDOM assertions&lt;br/&gt;• Pure math: hotspots, A–H MCQ, thumbnails&lt;br/&gt;• UI flows: courses, leaderboard, 15 badges" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontColor=#064E3B;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="1286" y="474" width="338" height="86" as="geometry"/>
-        </mxCell>
-        <mxCell id="qa_server" value="&lt;b&gt;Gate 3: Server Integration Suite (node:test)&lt;/b&gt;&lt;br/&gt;• RBAC 401/403 route guards &amp;amp; signed URLs&lt;br/&gt;• Local AI-failure degradation &amp;amp; quiz keys&lt;br/&gt;• Pure idempotent delta-XP &amp;amp; paper grading" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontColor=#064E3B;fontFamily=Helvetica;spacing=6;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="1286" y="572" width="338" height="86" as="geometry"/>
-        </mxCell>
-        <mxCell id="qa_decision" value="&lt;b&gt;QA Gate Pass?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=1.8;fontSize=10;fontStyle=1;fontColor=#78350F;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1385" y="676" width="140" height="74" as="geometry"/>
-        </mxCell>
-        <mxCell id="qa_vcs" value="&lt;b&gt;GitHub VCS + Repomix Audit Snapshots&lt;/b&gt;&lt;br/&gt;Transparent defect logging (BCS 2022) &amp;amp; P1–P6 traceability" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#64748B;strokeWidth=1.2;fontSize=9.2;fontColor=#334155;fontFamily=Helvetica;arcSize=8;spacing=4;" vertex="1" parent="1">
-          <mxGeometry x="1286" y="758" width="338" height="38" as="geometry"/>
-        </mxCell>
-        <mxCell id="ms_band" value="&lt;b&gt;UNIVERSITY OF GREENWICH COMP1682 NON-NEGOTIABLE ASSESSMENT MILESTONES &amp;amp; DELIVERABLES&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;strokeWidth=2;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;fontSize=11.5;fontColor=#92400E;fontFamily=Helvetica;spacingTop=8;spacingLeft=14;arcSize=3;" vertex="1" parent="1">
-          <mxGeometry x="20" y="855" width="1640" height="185" as="geometry"/>
-        </mxCell>
-        <mxCell id="ms_1" value="&lt;b&gt;◆ Milestone 1: Project Proposal &amp;amp; Pitch&lt;/b&gt;&lt;br/&gt;&lt;font color='#B45309'&gt;&lt;b&gt;Weighting: 10%  |  Term 1 (Week 6)&lt;/b&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• 2,000–3,000-word formal proposal&lt;br/&gt;• Aim, O1–O5, LSEPI &amp;amp; Gantt baseline&lt;br/&gt;• Mapped LOs: A, C" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=9.8;fontColor=#1E293B;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="40" y="892" width="375" height="128" as="geometry"/>
-        </mxCell>
-        <mxCell id="ms_2" value="&lt;b&gt;◆ Milestone 2: Initial (Contextual) Report&lt;/b&gt;&lt;br/&gt;&lt;font color='#B45309'&gt;&lt;b&gt;Weighting: Formative  |  Mid-Project&lt;/b&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• Progress audit &amp;amp; literature draft&lt;br/&gt;• Initial working software template demo&lt;br/&gt;• Mapped LOs: B – E" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=9.8;fontColor=#1E293B;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="448" y="892" width="375" height="128" as="geometry"/>
-        </mxCell>
-        <mxCell id="ms_3" value="&lt;b&gt;◆ Milestone 3: Final Report &amp;amp; Product Code&lt;/b&gt;&lt;br/&gt;&lt;font color='#B45309'&gt;&lt;b&gt;Weighting: 90%  |  Sprint 6 Close&lt;/b&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• 10,000–12,000-word technical report&lt;br/&gt;• Verified SmartEdu codebase ZIP archive&lt;br/&gt;• Mapped LOs: B – F" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=9.8;fontColor=#1E293B;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="856" y="892" width="375" height="128" as="geometry"/>
-        </mxCell>
-        <mxCell id="ms_4" value="&lt;b&gt;◆ Milestone 4: Compulsory Viva / Demo&lt;/b&gt;&lt;br/&gt;&lt;font color='#B45309'&gt;&lt;b&gt;Compulsory Gate  |  Post-Submission&lt;/b&gt;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;• Live full-stack demonstration to PhucLTH&lt;br/&gt;• Second Marker authorship &amp;amp; QA defence&lt;br/&gt;• Critical reflection &amp;amp; future work" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=9.8;fontColor=#1E293B;fontFamily=Helvetica;spacing=7;arcSize=8;" vertex="1" parent="1">
-          <mxGeometry x="1264" y="892" width="375" height="128" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_m12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B45309;strokeWidth=1.8;endArrow=classic;" edge="1" parent="1" source="ms_1" target="ms_2">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_m23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B45309;strokeWidth=1.8;endArrow=classic;" edge="1" parent="1" source="ms_2" target="ms_3">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_m34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B45309;strokeWidth=1.8;endArrow=classic;" edge="1" parent="1" source="ms_3" target="ms_4">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_dsr3_agile" value="Operationalised via Sprints 1–6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#002147;strokeWidth=2.2;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9.5;fontStyle=1;fontColor=#002147;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="dsr_3" target="sprint_col">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="708" y="290"/>
-              <mxPoint x="820" y="290"/>
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e_gov_sp" value="Governs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0284C7;strokeWidth=1.8;endArrow=classic;fontSize=9;fontStyle=1;fontColor=#0369A1;labelBackgroundColor=#F8FAFC;" edge="1" parent="1" source="gov_col" target="sprint_col">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_sp_qa" value="Verify" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#059669;strokeWidth=1.8;endArrow=classic;fontSize=9;fontStyle=1;fontColor=#065F46;labelBackgroundColor=#F8FAFC;" edge="1" parent="1" source="sprint_col" target="qa_col">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_qa_fail" value="Fail: Log Defect &amp;amp; Fix" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#DC2626;strokeWidth=1.6;dashed=1;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;fontStyle=1;fontColor=#B91C1C;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="qa_decision" target="sp_cycle">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1258" y="713"/>
-              <mxPoint x="1258" y="760"/>
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e_qa_pass" value="Pass: Verified Increment" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#059669;strokeWidth=2;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=9.5;fontStyle=1;fontColor=#065F46;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="qa_decision" target="dsr_5">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1655" y="713"/>
-              <mxPoint x="1655" y="290"/>
-              <mxPoint x="1260" y="290"/>
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e_agile_ms" value="Feeds Scheduled COMP1682 Submissions" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B45309;strokeWidth=1.8;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9.5;fontStyle=1;fontColor=#92400E;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="agile_band" target="ms_band">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-</mxfile>
+<mxGraphModel dx="1746" dy="907" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="title" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;fontFamily=Helvetica;arcSize=8;fontColor=default;verticalAlign=top;" value="&lt;b&gt;Figure 3: Hybrid Design Science Research (DSR) &amp;amp; Iterative Agile/DSDM Process Model — SmartEdu&lt;/b&gt;" vertex="1">
+      <mxGeometry height="1055" width="1640" x="20" y="15" as="geometry" />
+    </mxCell>
+    <mxCell id="dsr_band" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;dashed=1;dashPattern=8 4;verticalAlign=top;align=left;fontSize=11.5;fontFamily=Helvetica;spacingTop=8;spacingLeft=14;arcSize=3;fontColor=default;" value="&lt;b&gt;MACRO ACADEMIC RESEARCH FRAMEWORK — Design Science Research (DSR) Six-Activity Cycle (Hevner et al., 2004; Peffers et al., 2007)&lt;/b&gt;" vertex="1">
+      <mxGeometry height="195" width="1640" x="20" y="80" as="geometry" />
+    </mxCell>
+    <mxCell id="dsr_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;1. Problem Identification&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;i&gt;(Section 1 &amp;amp; Feasibility)&lt;/i&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• Fragmented school tools&lt;br&gt;• Split-attention PDFs &amp;amp; drift&lt;br&gt;• Minor-learner AI/PII risks" vertex="1">
+      <mxGeometry height="118" width="232" x="40" y="120" as="geometry" />
+    </mxCell>
+    <mxCell id="dsr_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;2. Define Objectives&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;i&gt;(Sections 2–3 &amp;amp; Analysis)&lt;/i&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• Aim &amp;amp; 5 Objectives (O1–O5)&lt;br&gt;• 6 Design Principles (P1–P6)&lt;br&gt;• MoSCoW FR1–FR20 &amp;amp; NFR1–10" vertex="1">
+      <mxGeometry height="118" width="238" x="306" y="120" as="geometry" />
+    </mxCell>
+    <mxCell id="dsr_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2.2;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;3. Design &amp;amp; Development&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;i&gt;(Expanded via Agile/DSDM Below)&lt;/i&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• 11 vertical feature slices&lt;br&gt;• 14 MongoDB collections + GridFS&lt;br&gt;• 6 timeboxed iterative sprints" vertex="1">
+      <mxGeometry height="118" width="260" x="578" y="120" as="geometry" />
+    </mxCell>
+    <mxCell id="dsr_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;4. Demonstration&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;i&gt;(Role-Based Prototypes)&lt;/i&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• Admin, Teacher &amp;amp; Student flows&lt;br&gt;• 4 Supervisor Review checkpoints&lt;br&gt;• Initial &amp;amp; final live demos" vertex="1">
+      <mxGeometry height="118" width="236" x="872" y="120" as="geometry" />
+    </mxCell>
+    <mxCell id="dsr_5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;5. Evaluation&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;i&gt;(Technical &amp;amp; Governance QA)&lt;/i&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• Vitest &amp;amp; node:test suites&lt;br&gt;• checkModulePaths.js gate&lt;br&gt;• ISO/IEC 25010 &amp;amp; LSEPI audit" vertex="1">
+      <mxGeometry height="118" width="236" x="1142" y="120" as="geometry" />
+    </mxCell>
+    <mxCell id="dsr_6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;6. Communication&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;i&gt;(COMP1682 Dissemination)&lt;/i&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• Project Proposal &amp;amp; Pitch&lt;br&gt;• Final Report (10k–12k words)&lt;br&gt;• Code archive &amp;amp; Viva defence" vertex="1">
+      <mxGeometry height="118" width="228" x="1412" y="120" as="geometry" />
+    </mxCell>
+    <mxCell id="e_d12" edge="1" parent="1" source="dsr_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=classic;fontColor=default;" target="dsr_2" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_d23" edge="1" parent="1" source="dsr_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=classic;fontColor=default;" target="dsr_3" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_d34" edge="1" parent="1" source="dsr_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=classic;fontColor=default;" target="dsr_4" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_d45" edge="1" parent="1" source="dsr_4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=classic;fontColor=default;" target="dsr_5" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_d56" edge="1" parent="1" source="dsr_5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=classic;fontColor=default;" target="dsr_6" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_eval_back" edge="1" parent="1" source="dsr_5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.6;dashed=1;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=9.5;fontStyle=1;fontColor=default;labelBackgroundColor=#F0F6FC;" target="dsr_2" value="Iterative DSR Refinement (Feedback from Reviews, Tests &amp;amp; ISO 25010 Audit)">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1260" y="260" />
+          <mxPoint x="425" y="260" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="agile_band" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2.2;dashed=1;dashPattern=8 4;verticalAlign=top;align=left;fontSize=11.5;fontFamily=Helvetica;spacingTop=8;spacingLeft=14;arcSize=3;fontColor=default;" value="&lt;b&gt;SOFTWARE ENGINEERING EXECUTION ENGINE — Iterative Agile Scrum &amp;amp; DSDM Timeboxed Delivery (Sprints 1–6  |  16 Weeks / 80 Working Days)&lt;/b&gt;" vertex="1">
+      <mxGeometry height="520" width="1640" x="20" y="305" as="geometry" />
+    </mxCell>
+    <mxCell id="gov_col" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=10.5;fontFamily=Helvetica;spacingTop=6;spacingLeft=10;arcSize=4;fontColor=default;" value="&lt;b&gt;DSDM &amp;amp; Agile Governance Controls&lt;/b&gt;" vertex="1">
+      <mxGeometry height="464" width="330" x="40" y="342" as="geometry" />
+    </mxCell>
+    <mxCell id="gov_moscow" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;1. MoSCoW Backlog Prioritisation&lt;/b&gt;&lt;br&gt;• &lt;b&gt;Must Have:&lt;/b&gt; Auth, RBAC, Subjects, PDFs, Quizzes&lt;br&gt;• &lt;b&gt;Should Have:&lt;/b&gt; Hotspots, Courses, Events, Chat, XP&lt;br&gt;• &lt;b&gt;Could Have:&lt;/b&gt; Video Insights, Activity Feed&lt;br&gt;• &lt;b&gt;Won&#39;t Have:&lt;/b&gt; Timetables, Billing, Payroll" vertex="1">
+      <mxGeometry height="108" width="300" x="55" y="376" as="geometry" />
+    </mxCell>
+    <mxCell id="gov_timebox" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;2. Fixed Timeboxing (6 Sprints)&lt;/b&gt;&lt;br&gt;• 2–3 week fixed iterations across 16 weeks&lt;br&gt;• Includes +1 wk Sprint 4 buffer for pdf.js&lt;br&gt;• Scope flexes via MoSCoW; deadlines stay fixed" vertex="1">
+      <mxGeometry height="88" width="300" x="55" y="496" as="geometry" />
+    </mxCell>
+    <mxCell id="gov_dsdm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;3. DSDM 5-Phase Alignment&lt;/b&gt;&lt;br&gt;• Feasibility (S1) → Business Study (S1–2)&lt;br&gt;• Functional Model Iteration (S2–4)&lt;br&gt;• Design &amp;amp; Build (S4–6) → Implementation (S6)" vertex="1">
+      <mxGeometry height="88" width="300" x="55" y="596" as="geometry" />
+    </mxCell>
+    <mxCell id="gov_review" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;4. Facilitated Supervisor Reviews&lt;/b&gt;&lt;br&gt;• 4 structured checkpoints with &lt;b&gt;PhucLTH&lt;/b&gt;:&lt;br&gt;  R1 Scope • R2 Storage • R3 AI • R4 Pre-Sub QA&lt;br&gt;• Continuous Risk Register monitoring (R1–R6)" vertex="1">
+      <mxGeometry height="94" width="300" x="55" y="696" as="geometry" />
+    </mxCell>
+    <mxCell id="sprint_col" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=10.5;fontFamily=Helvetica;spacingTop=6;spacingLeft=10;arcSize=4;fontColor=default;" value="&lt;b&gt;Six Timeboxed Vertical-Slice Sprints (Iterative Increment Construction — client/ + server/)&lt;/b&gt;" vertex="1">
+      <mxGeometry height="464" width="850" x="395" y="342" as="geometry" />
+    </mxCell>
+    <mxCell id="sp_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;Sprint 1 (W1–W2)&lt;/b&gt;  &lt;font&gt;[Feasibility]&lt;/font&gt;&lt;br&gt;&lt;b&gt;Inception &amp;amp; Core Auth&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Lit review, P1–P6 &amp;amp; Proposal&lt;br&gt;• Express 5 + React 19 scaffold&lt;br&gt;• HTTP-only JWT &amp;amp; RBAC guards&lt;br&gt;• Random-password seed.js" vertex="1">
+      <mxGeometry height="150" width="256" x="412" y="378" as="geometry" />
+    </mxCell>
+    <mxCell id="sp_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;Sprint 2 (W3–W5)&lt;/b&gt;  &lt;font&gt;[Business]&lt;/font&gt;&lt;br&gt;&lt;b&gt;Users, Classes &amp;amp; Courses&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Admin User &amp;amp; Class CRUD&lt;br&gt;• Unified Subject catalogue (P1)&lt;br&gt;• Teacher elective approval roster&lt;br&gt;• &lt;i&gt;Milestone: Supervisor Review 1&lt;/i&gt;" vertex="1">
+      <mxGeometry height="150" width="256" x="692" y="378" as="geometry" />
+    </mxCell>
+    <mxCell id="sp_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;Sprint 3 (W6–W8)&lt;/b&gt;  &lt;font&gt;[Prototype]&lt;/font&gt;&lt;br&gt;&lt;b&gt;Storage &amp;amp; PDF Ingestion&lt;/b&gt;&lt;br&gt;&lt;br&gt;• GridFS &amp;amp; LocalFS drivers&lt;br&gt;• Magic-byte &amp;amp; photo-to-PDF&lt;br&gt;• HMAC signed URLs &amp;amp; reorder&lt;br&gt;• &lt;i&gt;Milestone: Review 2 / Init. Rpt&lt;/i&gt;" vertex="1">
+      <mxGeometry height="150" width="256" x="972" y="378" as="geometry" />
+    </mxCell>
+    <mxCell id="sp_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.8;verticalAlign=top;align=left;fontSize=9.4;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;Sprint 4 (W9–W11 +1w)&lt;/b&gt; &lt;font&gt;[Build]&lt;/font&gt;&lt;br&gt;&lt;b&gt;AI Hotspots, Notes &amp;amp; Quiz&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Central Gemini gateway (P2)&lt;br&gt;• pdfjs-dist 2D affine hotspots&lt;br&gt;• Draggable popover &amp;amp; A–H picker&lt;br&gt;• Notes, Flashcards, Server Quiz" vertex="1">
+      <mxGeometry height="150" width="256" x="412" y="560" as="geometry" />
+    </mxCell>
+    <mxCell id="sp_5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;Sprint 5 (W12–W13)&lt;/b&gt;  &lt;font&gt;[Build]&lt;/font&gt;&lt;br&gt;&lt;b&gt;Events, Chat &amp;amp; AI Alerts&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Auto-expiring Events spotlight&lt;br&gt;• Polled Class &amp;amp; Course chats&lt;br&gt;• Floating AI NotificationDrawer&lt;br&gt;• &lt;i&gt;Milestone: Supervisor Review 3&lt;/i&gt;" vertex="1">
+      <mxGeometry height="150" width="256" x="692" y="560" as="geometry" />
+    </mxCell>
+    <mxCell id="sp_6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;verticalAlign=top;align=left;fontSize=9.4;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;Sprint 6 (W14–W16)&lt;/b&gt;  &lt;font&gt;[Deploy]&lt;/font&gt;&lt;br&gt;&lt;b&gt;Gamification, QA &amp;amp; Report&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Marked GradePaperViewer&lt;br&gt;• Idempotent XP, Leaderboard, 15 Badges&lt;br&gt;• Full QA, ISO 25010 &amp;amp; LSEPI&lt;br&gt;• &lt;i&gt;Milestone: Review 4 &amp;amp; Viva&lt;/i&gt;" vertex="1">
+      <mxGeometry height="150" width="256" x="972" y="560" as="geometry" />
+    </mxCell>
+    <mxCell id="sp_cycle" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.3;fontSize=9.8;fontFamily=Helvetica;arcSize=10;spacing=6;fontColor=default;" value="&lt;b&gt;Per-Sprint Micro-Cycle:&lt;/b&gt;   Select MoSCoW Stories  →  Build Mirrored Vertical Slice (client/ + server/)  →  Run Automated QA Gates  →  Commit &amp;amp; Review Increment" vertex="1">
+      <mxGeometry height="56" width="816" x="412" y="732" as="geometry" />
+    </mxCell>
+    <mxCell id="e_s12" edge="1" parent="1" source="sp_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontColor=default;" target="sp_2" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_s23" edge="1" parent="1" source="sp_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontColor=default;" target="sp_3" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_s34" edge="1" parent="1" source="sp_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontColor=default;" target="sp_4" value="">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1100" y="544" />
+          <mxPoint x="540" y="544" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="e_s45" edge="1" parent="1" source="sp_4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontColor=default;" target="sp_5" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_s56" edge="1" parent="1" source="sp_5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontColor=default;" target="sp_6" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="qa_col" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=10.5;fontFamily=Helvetica;spacingTop=6;spacingLeft=10;arcSize=4;fontColor=default;" value="&lt;b&gt;Automated QA &amp;amp; Structural Integrity Gates&lt;/b&gt;" vertex="1">
+      <mxGeometry height="464" width="370" x="1270" y="342" as="geometry" />
+    </mxCell>
+    <mxCell id="qa_static" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;Gate 1: Static Code &amp;amp; Import Gate&lt;/b&gt;&lt;br&gt;• ESLint (React hooks &amp;amp; dependency hygiene)&lt;br&gt;• &lt;b&gt;checkModulePaths.js&lt;/b&gt; (npm pretest hook)&lt;br&gt;  Halts test run if stale relative imports exist" vertex="1">
+      <mxGeometry height="86" width="338" x="1286" y="376" as="geometry" />
+    </mxCell>
+    <mxCell id="qa_client" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;Gate 2: Client Automated Suite (Vitest 5)&lt;/b&gt;&lt;br&gt;• React Testing Library + JSDOM assertions&lt;br&gt;• Pure math: hotspots, A–H MCQ, thumbnails&lt;br&gt;• UI flows: courses, leaderboard, 15 badges" vertex="1">
+      <mxGeometry height="86" width="338" x="1286" y="474" as="geometry" />
+    </mxCell>
+    <mxCell id="qa_server" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.3;verticalAlign=top;align=left;fontSize=9.5;fontFamily=Helvetica;spacing=6;arcSize=8;fontColor=default;" value="&lt;b&gt;Gate 3: Server Integration Suite (node:test)&lt;/b&gt;&lt;br&gt;• RBAC 401/403 route guards &amp;amp; signed URLs&lt;br&gt;• Local AI-failure degradation &amp;amp; quiz keys&lt;br&gt;• Pure idempotent delta-XP &amp;amp; paper grading" vertex="1">
+      <mxGeometry height="86" width="338" x="1286" y="572" as="geometry" />
+    </mxCell>
+    <mxCell id="qa_decision" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.8;fontSize=10;fontStyle=1;fontFamily=Helvetica;fontColor=default;" value="&lt;b&gt;QA Gate Pass?&lt;/b&gt;" vertex="1">
+      <mxGeometry height="74" width="140" x="1385" y="676" as="geometry" />
+    </mxCell>
+    <mxCell id="qa_vcs" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;fontSize=9.2;fontFamily=Helvetica;arcSize=8;spacing=4;fontColor=default;" value="&lt;b&gt;GitHub VCS + Repomix Audit Snapshots&lt;/b&gt;&lt;br&gt;Transparent defect logging (BCS 2022) &amp;amp; P1–P6 traceability" vertex="1">
+      <mxGeometry height="38" width="338" x="1286" y="758" as="geometry" />
+    </mxCell>
+    <mxCell id="ms_band" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;fontSize=11.5;fontFamily=Helvetica;spacingTop=8;spacingLeft=14;arcSize=3;fontColor=default;" value="&lt;b&gt;UNIVERSITY OF GREENWICH COMP1682 NON-NEGOTIABLE ASSESSMENT MILESTONES &amp;amp; DELIVERABLES&lt;/b&gt;" vertex="1">
+      <mxGeometry height="185" width="1640" x="20" y="855" as="geometry" />
+    </mxCell>
+    <mxCell id="ms_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;◆ Milestone 1: Project Proposal &amp;amp; Pitch&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;b&gt;Weighting: 10%  |  Term 1 (Week 6)&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• 2,000–3,000-word formal proposal&lt;br&gt;• Aim, O1–O5, LSEPI &amp;amp; Gantt baseline&lt;br&gt;• Mapped LOs: A, C" vertex="1">
+      <mxGeometry height="128" width="375" x="40" y="892" as="geometry" />
+    </mxCell>
+    <mxCell id="ms_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;◆ Milestone 2: Initial (Contextual) Report&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;b&gt;Weighting: Formative  |  Mid-Project&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• Progress audit &amp;amp; literature draft&lt;br&gt;• Initial working software template demo&lt;br&gt;• Mapped LOs: B – E" vertex="1">
+      <mxGeometry height="128" width="375" x="448" y="892" as="geometry" />
+    </mxCell>
+    <mxCell id="ms_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;◆ Milestone 3: Final Report &amp;amp; Product Code&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;b&gt;Weighting: 90%  |  Sprint 6 Close&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• 10,000–12,000-word technical report&lt;br&gt;• Verified SmartEdu codebase ZIP archive&lt;br&gt;• Mapped LOs: B – F" vertex="1">
+      <mxGeometry height="128" width="375" x="856" y="892" as="geometry" />
+    </mxCell>
+    <mxCell id="ms_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.6;verticalAlign=top;align=left;fontSize=9.8;fontFamily=Helvetica;spacing=7;arcSize=8;fontColor=default;" value="&lt;b&gt;◆ Milestone 4: Compulsory Viva / Demo&lt;/b&gt;&lt;br&gt;&lt;font&gt;&lt;b&gt;Compulsory Gate  |  Post-Submission&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;• Live full-stack demonstration to PhucLTH&lt;br&gt;• Second Marker authorship &amp;amp; QA defence&lt;br&gt;• Critical reflection &amp;amp; future work" vertex="1">
+      <mxGeometry height="128" width="375" x="1264" y="892" as="geometry" />
+    </mxCell>
+    <mxCell id="e_m12" edge="1" parent="1" source="ms_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontColor=default;" target="ms_2" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_m23" edge="1" parent="1" source="ms_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontColor=default;" target="ms_3" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_m34" edge="1" parent="1" source="ms_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontColor=default;" target="ms_4" value="">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_dsr3_agile" edge="1" parent="1" source="dsr_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2.2;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9.5;fontStyle=1;fontColor=default;labelBackgroundColor=#FFFFFF;" target="sprint_col" value="Operationalised via Sprints 1–6">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="708" y="290" />
+          <mxPoint x="820" y="290" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="e_gov_sp" edge="1" parent="1" source="gov_col" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontSize=9;fontStyle=1;fontColor=default;labelBackgroundColor=#F8FAFC;" target="sprint_col" value="Governs">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_sp_qa" edge="1" parent="1" source="sprint_col" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;fontSize=9;fontStyle=1;fontColor=default;labelBackgroundColor=#F8FAFC;" target="qa_col" value="Verify">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_qa_fail" edge="1" parent="1" source="qa_decision" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.6;dashed=1;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;fontStyle=1;fontColor=default;labelBackgroundColor=#FFFFFF;" target="sp_cycle" value="Fail: Log Defect &amp;amp; Fix">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1258" y="713" />
+          <mxPoint x="1258" y="760" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="e_qa_pass" edge="1" parent="1" source="qa_decision" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=9.5;fontStyle=1;fontColor=default;labelBackgroundColor=#FFFFFF;" target="dsr_5" value="Pass: Verified Increment">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1655" y="713" />
+          <mxPoint x="1655" y="290" />
+          <mxPoint x="1260" y="290" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="e_agile_ms" edge="1" parent="1" source="agile_band" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.8;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9.5;fontStyle=1;fontColor=default;labelBackgroundColor=#FFFFFF;" target="ms_band" value="Feeds Scheduled COMP1682 Submissions">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel>
