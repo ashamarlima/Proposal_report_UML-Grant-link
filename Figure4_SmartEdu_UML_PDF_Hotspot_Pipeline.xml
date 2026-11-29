@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-29T15:20:00.000Z" agent="SmartEdu COMP1682 Standard UML Generator" version="24.7.17" type="device">
+  <diagram id="smartedu-uml-activity-fig4" name="Figure 4 - UML Activity Diagram (PDF Hotspot Pipeline)">
+    <mxGraphModel dx="1760" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1020" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="uml_frame" value="act Figure 4: AI Lesson Section Indexing &amp;amp; Client-Side PDF Question Hotspot Pipeline" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=560;height=30;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Helvetica;fontSize=11;fontStyle=1;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="1720" height="990" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane_server" value="«partition» SERVER-SIDE INGESTION &amp;amp; INDEXING  (Express 5 + Storage Drivers + Gemini AI Gateway)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Helvetica;fontSize=12;fontStyle=1;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="1680" height="415" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_start" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="65" y="151" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_upload" value="&lt;b&gt;Upload Lesson Material&lt;/b&gt;&lt;br/&gt;Teacher/Admin submits&lt;br/&gt;PDF or image file" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="125" y="130" width="145" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_magic" value="&lt;b&gt;Magic-Byte Sniff&lt;/b&gt;&lt;br/&gt;Verify binary signature&lt;br/&gt;(shared/images.js, pdf.js)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="305" y="130" width="150" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_dec_img" value="Image&lt;br/&gt;upload?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="495" y="134" width="96" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_convert" value="&lt;b&gt;Convert Image to PDF&lt;/b&gt;&lt;br/&gt;Normalize via sharp &amp;amp;&lt;br/&gt;wrap single-page pdf-lib" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="463" y="250" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_persist" value="&lt;b&gt;Persist PDF Binary &amp;amp; Metadata&lt;/b&gt;&lt;br/&gt;GridFS / LocalFS driver +&lt;br/&gt;LessonMaterial record" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="655" y="130" width="185" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_extract" value="&lt;b&gt;Extract Lesson Text&lt;/b&gt;&lt;br/&gt;pdf-parse text layer or&lt;br/&gt;Gemini vision fallback" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="880" y="130" width="165" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_dec_txt" value="Readable&lt;br/&gt;text?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1085" y="134" width="100" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_fallback" value="&lt;b&gt;Graceful Fallback&lt;/b&gt;&lt;br/&gt;Set hasText = false;&lt;br/&gt;keep PDF viewable, skip scan" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="250" width="180" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_scan" value="&lt;b&gt;Async Background AI Scan&lt;/b&gt;&lt;br/&gt;Invoke sectionExtraction.js&lt;br/&gt;via centralised ai.js gateway" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="130" width="185" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_save_sec" value="&lt;b&gt;Persist LessonSection Docs&lt;/b&gt;&lt;br/&gt;kind (section | question), page,&lt;br/&gt;title, text, A–H options, order" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1490" y="130" width="205" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_status" value="&lt;b&gt;Update sectionsStatus&lt;/b&gt;&lt;br/&gt;pending → ready / failed&lt;br/&gt;(best-effort; PDF still opens)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1490" y="250" width="205" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_recovery" value="&lt;b&gt;Admin / Teacher Recovery&lt;/b&gt;&lt;br/&gt;Rename, merge, or re-scan&lt;br/&gt;(SectionsManagerModal)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="368" width="185" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_endpoint" value="&lt;b&gt;Serve Sections API&lt;/b&gt;&lt;br/&gt;GET /materials/:id/sections&lt;br/&gt;(status + ordered sections)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1490" y="368" width="205" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_note_p2" value="&lt;b&gt;«note» Principle P2 (Local Failure)&lt;/b&gt;&lt;br/&gt;Binary persistence in GridFS/LocalFS is decoupled from AI text extraction and section indexing. External Gemini outages or scanned image-only PDFs never block lesson uploads or signed PDF viewing." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="65" y="345" width="355" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s01" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="s_start" target="s_upload">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="s_upload" target="s_magic">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="s_magic" target="s_dec_img">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s34_pdf" value="[no: PDF]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="s_dec_img" target="s_persist">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s34_img" value="[yes: image]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="s_dec_img" target="s_convert">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s_conv_pers" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.25;entryY=1;" edge="1" parent="1" source="s_convert" target="s_persist">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="701" y="285"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_s45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="s_persist" target="s_extract">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s56" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="s_extract" target="s_dec_txt">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s67_yes" value="[yes]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="s_dec_txt" target="s_scan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s67_no" value="[no / failed]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="s_dec_txt" target="s_fallback">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s_fb_rec" value="[manual re-read]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;dashed=1;dashPattern=6 4;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="s_fallback" target="s_recovery">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1135" y="404"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_s_rec_scan" value="[re-scan]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;dashed=1;dashPattern=6 4;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="s_recovery" target="s_scan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s78" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="s_scan" target="s_save_sec">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s89" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="s_save_sec" target="s_status">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s9a" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="s_status" target="s_endpoint">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_s_stat_rec" value="[failed / edit]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;dashed=1;dashPattern=6 4;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="s_status" target="s_recovery">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1465" y="284"/>
+              <mxPoint x="1465" y="404"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_note_s" value="" style="endArrow=none;dashed=1;dashPattern=3 3;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="s_note_p2" target="s_persist">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="392"/>
+              <mxPoint x="685" y="392"/>
+              <mxPoint x="685" y="202"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lane_client" value="«partition» CLIENT-SIDE RENDERING &amp;amp; CONTEXTUAL TUTORING  (React 19 + pdfjs-dist Web Worker)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Helvetica;fontSize=12;fontStyle=1;collapsible=0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="535" width="1680" height="450" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_fetch" value="&lt;b&gt;Fetch Signed PDF &amp;amp; Sections&lt;/b&gt;&lt;br/&gt;GET signed HMAC URL + poll&lt;br/&gt;/sections while pending" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="65" y="595" width="200" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_pdfjs" value="&lt;b&gt;Render PDF via Web Worker&lt;/b&gt;&lt;br/&gt;pdfjs-dist serialised canvas draw&lt;br/&gt;+ page.getTextContent()" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="305" y="595" width="210" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_hotspot" value="&lt;b&gt;Match Question Coordinates&lt;/b&gt;&lt;br/&gt;pdfQuestionHotspots.js: NFKC fold&lt;br/&gt;+ 2D affine viewport transform" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="555" y="595" width="215" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_bbox" value="&lt;b&gt;Compute Union Bounding Box&lt;/b&gt;&lt;br/&gt;Union matched text items +&lt;br/&gt;3 px halo (no AI coordinates)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="810" y="595" width="200" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_dec_match" value="Text match&lt;br/&gt;on page?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1055" y="600" width="104" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_overlay" value="&lt;b&gt;Overlay Clickable Hotspots&lt;/b&gt;&lt;br/&gt;Position accessible buttons&lt;br/&gt;directly over printed questions" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1215" y="595" width="215" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_rail" value="&lt;b&gt;List in AI Lesson Index Rail&lt;/b&gt;&lt;br/&gt;Question remains selectable&lt;br/&gt;from side rail (scanned fallback)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1007" y="725" width="200" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_merge" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="1304" y="738" width="36" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_popover" value="&lt;b&gt;Open SectionChatPopover&lt;/b&gt;&lt;br/&gt;Draggable, corner-resizable&lt;br/&gt;(&amp;lt;720 px mobile bottom sheet)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1445" y="722" width="250" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_choices" value="&lt;b&gt;Render A–H MCQ Chooser&lt;/b&gt;&lt;br/&gt;questionChoices.js picker +&lt;br/&gt;sessionStorage-only transcript" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1445" y="865" width="250" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_post" value="&lt;b&gt;POST Contextual Q&amp;amp;A&lt;/b&gt;&lt;br/&gt;POST /materials/:id/sections/:sid/ask&lt;br/&gt;(selected choice/prompt + context)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1085" y="865" width="290" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_answer" value="&lt;b&gt;Render Grounded AI Answer&lt;/b&gt;&lt;br/&gt;Server invokes Gemini gateway;&lt;br/&gt;display AiMarkdown ('AI can make mistakes')" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=10.5;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="710" y="865" width="315" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_end" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="625" y="887" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_note_priv" value="&lt;b&gt;«note» Privacy &amp;amp; Concurrency Controls&lt;/b&gt;&lt;br/&gt;1. Canvas draws are serialised via Promise chains (renderChainRef) to avoid pdf.js resize race errors.&lt;br/&gt;2. Section Q&amp;amp;A transcripts reside strictly in browser sessionStorage (never persisted server-side, supporting ICO Children's Code)." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="65" y="825" width="480" height="115" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_fetch" target="c_pdfjs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_pdfjs" target="c_hotspot">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_hotspot" target="c_bbox">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_bbox" target="c_dec_match">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c56_yes" value="[yes]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c_dec_match" target="c_overlay">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c56_no" value="[no]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="c_dec_match" target="c_rail">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c_ov_m" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="c_overlay" target="c_merge">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c_rl_m" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c_rail" target="c_merge">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c_m_pop" value="click question" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c_merge" target="c_popover">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c_pop_ch" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="c_popover" target="c_choices">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c_ch_post" value="choice / follow-up" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="c_choices" target="c_post">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c_post_ans" value="JSON response" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="c_post" target="c_answer">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_c_ans_end" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="c_answer" target="c_end">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_note_c" value="" style="endArrow=none;dashed=1;dashPattern=3 3;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="c_note_priv" target="c_pdfjs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="825"/>
+              <mxPoint x="410" y="669"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cross_pdf" value="«objectFlow» signed PDF bytes (HMAC-SHA256)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;dashed=1;dashPattern=6 4;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.6;exitY=1;entryX=0.35;entryY=0;" edge="1" parent="1" source="s_persist" target="c_fetch">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="766" y="495"/>
+              <mxPoint x="135" y="495"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cross_sec" value="«objectFlow» stored sections + sectionsStatus" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;dashed=1;dashPattern=6 4;endArrow=open;endSize=9;fontColor=#000000;fontFamily=Helvetica;fontSize=9.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.7;entryY=0;" edge="1" parent="1" source="s_endpoint" target="c_fetch">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1592" y="515"/>
+              <mxPoint x="205" y="515"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
